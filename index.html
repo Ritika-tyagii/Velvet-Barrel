@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Velvet Barrel | Crafted for Every Celebration</title>
+<meta name="description" content="Velvet Barrel — a premium liquor brand offering handcrafted Whisky, Rum, Vodka, Gin, Wine and exclusive collections." />
+
+<!-- Google Fonts: Playfair Display (headings), Montserrat (body), Poppins (CTA buttons) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Montserrat:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome (icons: social + why-choose-us + cart) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<!-- External stylesheet -->
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================== NAVBAR ============================== -->
+<header class="navbar" id="navbar">
+  <div class="navbar__inner">
+    <a href="#home" class="navbar__logo">
+      <span class="navbar__logo-main">VELVET BARREL</span>
+      <span class="navbar__logo-tagline">Crafted for Every Celebration</span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks">
+      <a href="#home" class="navbar__link">Home</a>
+      <a href="#categories" class="navbar__link">Collections</a>
+      <a href="#bestsellers" class="navbar__link">Best Sellers</a>
+      <a href="#story" class="navbar__link">Our Story</a>
+      <a href="#reviews" class="navbar__link">Reviews</a>
+      <a href="#footer" class="navbar__link">Contact</a>
+    </nav>
+
+    <div class="navbar__right">
+      <a href="#bestsellers" class="btn btn--outline-light btn--sm navbar__cta-desktop">Shop Premium</a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+        <span class="navbar__toggle-bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============================== 1. HERO SECTION ============================== -->
+<section class="hero" id="home">
+  <div class="hero__bg"></div>
+
+  <!-- floating golden particles -->
+  <div class="hero__particles" id="heroParticles"></div>
+
+  <div class="hero__inner">
+    <div class="hero__content reveal">
+      <span class="hero__eyebrow">Velvet Barrel</span>
+      <h1 class="hero__heading">Experience the <em>Art</em> of Premium Spirits</h1>
+      <p class="hero__subheading">Discover handcrafted Whisky, Rum, Vodka, Gin, Wine &amp; Exclusive Collections made for unforgettable moments.</p>
+      <div class="hero__cta-group">
+        <a href="#categories" class="btn btn--primary">Explore Collection</a>
+        <a href="#bestsellers" class="btn btn--outline-light">Shop Premium</a>
+      </div>
+    </div>
+
+    <div class="hero__visual reveal reveal-delay-2">
+      <div class="hero__bottle-glow"></div>
+      <svg class="hero__bottle-svg" id="parallaxBottle" viewBox="0 0 160 400" xmlns="http://www.w3.org/2000/svg" style="color:#B88A44">
+        <use href="#bottle-shape" fill="currentColor" opacity="0.95"></use>
+        <rect x="25" y="230" width="110" height="90" rx="6" fill="rgba(255,255,255,0.14)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+        <text x="80" y="270" text-anchor="middle" font-family="Playfair Display, serif" font-size="14" fill="#fff" opacity="0.85">VELVET</text>
+        <text x="80" y="290" text-anchor="middle" font-family="Poppins, sans-serif" font-size="8" letter-spacing="2" fill="#fff" opacity="0.6">BARREL</text>
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero__scroll-cue">
+    <span>Scroll</span>
+    <span class="hero__scroll-cue-line"></span>
+  </div>
+</section>
+
+<!-- Hidden reusable bottle silhouette, referenced via <use> across the page -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bottle-shape" viewBox="0 0 160 400">
+    <rect x="60" y="0" width="40" height="18" rx="4" />
+    <rect x="68" y="16" width="24" height="62" />
+    <path d="M40,78 C40,78 46,102 30,132 C15,161 10,200 10,260 L10,370 C10,386 24,400 40,400 L120,400 C136,400 150,386 150,370 L150,260 C150,200 145,161 130,132 C114,102 120,78 120,78 Z" />
+  </symbol>
+</svg>
+
+<!-- ============================== 2. FEATURED CATEGORIES ============================== -->
+<section class="categories" id="categories">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">Explore</span>
+      <h2 class="section-head__title section-head__title--onDark">Featured Categories</h2>
+      <p class="section-head__subtitle section-head__subtitle--onDark">Six worlds of craftsmanship, one destination.</p>
+    </div>
+
+    <div class="categories__grid">
+      <article class="category-card reveal reveal-delay-1">
+        <div class="category-card__icon">🥃</div>
+        <h3 class="category-card__name">Whisky</h3>
+        <p class="category-card__desc">Slow-aged single malts and blends with deep amber character.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+
+      <article class="category-card reveal reveal-delay-2">
+        <div class="category-card__icon">🥃</div>
+        <h3 class="category-card__name">Rum</h3>
+        <p class="category-card__desc">Rich, molasses-driven spirits distilled for warmth and depth.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+
+      <article class="category-card reveal reveal-delay-3">
+        <div class="category-card__icon">🍸</div>
+        <h3 class="category-card__name">Vodka</h3>
+        <p class="category-card__desc">Ultra-smooth, multi-filtered vodka crafted for pure clarity.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+
+      <article class="category-card reveal reveal-delay-1">
+        <div class="category-card__icon">🍷</div>
+        <h3 class="category-card__name">Wine</h3>
+        <p class="category-card__desc">Curated reds and whites from celebrated vineyards.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+
+      <article class="category-card reveal reveal-delay-2">
+        <div class="category-card__icon">🍹</div>
+        <h3 class="category-card__name">Gin</h3>
+        <p class="category-card__desc">Botanical-forward gin, distilled in small luxury batches.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+
+      <article class="category-card reveal reveal-delay-3">
+        <div class="category-card__icon">🥂</div>
+        <h3 class="category-card__name">Brandy</h3>
+        <p class="category-card__desc">Golden reserve brandy, aged to perfection in oak barrels.</p>
+        <a href="#bestsellers" class="category-card__btn">Shop Now →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 3. BEST SELLERS ============================== -->
+<section class="bestsellers" id="bestsellers">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">Fan Favorites</span>
+      <h2 class="section-head__title">Best Sellers</h2>
+      <p class="section-head__subtitle">Our most-loved bottles, chosen by connoisseurs.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="bestsellers__scroller reveal">
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#8a5a2b">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Royal Oak Whisky</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.9</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹3,499</span>
+          <button class="product-card__cart-btn" aria-label="Add Royal Oak Whisky to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#6b3a1f">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Midnight Rum</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.7</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹2,299</span>
+          <button class="product-card__cart-btn" aria-label="Add Midnight Rum to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#b9c4c9">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Crystal Vodka</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.8</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹1,899</span>
+          <button class="product-card__cart-btn" aria-label="Add Crystal Vodka to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#B88A44">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Golden Reserve Brandy</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.9</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹4,199</span>
+          <button class="product-card__cart-btn" aria-label="Add Golden Reserve Brandy to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#4a5a52">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Velvet Gin</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.6</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹2,599</span>
+          <button class="product-card__cart-btn" aria-label="Add Velvet Gin to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="badge product-card__badge">Premium</span>
+        <div class="product-card__bottle" style="color:#7A0E1A">
+          <svg viewBox="0 0 160 400"><use href="#bottle-shape" fill="currentColor"></use></svg>
+        </div>
+        <h3 class="product-card__name">Crimson Wine</h3>
+        <div class="product-card__rating"><span class="stars">★★★★★</span> 4.8</div>
+        <div class="product-card__footer">
+          <span class="product-card__price">₹1,599</span>
+          <button class="product-card__cart-btn" aria-label="Add Crimson Wine to cart"><i class="fa-solid fa-cart-plus"></i></button>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 4. WHY CHOOSE VELVET BARREL ============================== -->
+<section class="why-us" id="why-us">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">The Velvet Promise</span>
+      <h2 class="section-head__title">Why Choose Velvet Barrel</h2>
+    </div>
+
+    <div class="why-us__grid">
+      <div class="why-us__item reveal reveal-delay-1">
+        <div class="why-us__icon"><i class="fa-solid fa-earth-asia"></i></div>
+        <p class="why-us__label">Premium Imported Quality</p>
+      </div>
+      <div class="why-us__item reveal reveal-delay-2">
+        <div class="why-us__icon"><i class="fa-solid fa-hourglass-half"></i></div>
+        <p class="why-us__label">Aged to Perfection</p>
+      </div>
+      <div class="why-us__item reveal reveal-delay-3">
+        <div class="why-us__icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <p class="why-us__label">Fast Delivery</p>
+      </div>
+      <div class="why-us__item reveal reveal-delay-1">
+        <div class="why-us__icon"><i class="fa-solid fa-lock"></i></div>
+        <p class="why-us__label">Secure Checkout</p>
+      </div>
+      <div class="why-us__item reveal reveal-delay-2">
+        <div class="why-us__icon"><i class="fa-solid fa-certificate"></i></div>
+        <p class="why-us__label">Authentic Products</p>
+      </div>
+      <div class="why-us__item reveal reveal-delay-3">
+        <div class="why-us__icon"><i class="fa-solid fa-headset"></i></div>
+        <p class="why-us__label">Premium Customer Support</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 5. BRAND STORY ============================== -->
+<section class="story" id="story">
+  <div class="container">
+    <div class="story__grid">
+      <div class="story__media reveal">
+        <div class="story__media-pattern"></div>
+        <svg viewBox="0 0 160 400" style="color:#B88A44"><use href="#bottle-shape" fill="currentColor" opacity="0.85"></use></svg>
+        <span class="story__media-caption">Founder &amp; Distillery</span>
+      </div>
+
+      <div class="story__content reveal reveal-delay-2">
+        <span class="story__eyebrow">Our Story</span>
+        <h2 class="story__title">Our Story</h2>
+        <p class="story__text">Every bottle tells a story of craftsmanship, tradition and celebration. At Velvet Barrel, every spirit is carefully selected to deliver a premium drinking experience.</p>
+        <a href="#footer" class="btn btn--outline">Learn More</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 6. PREMIUM COLLECTION BANNER ============================== -->
+<section class="collection-banner" id="collection">
+  <div class="collection-banner__smoke"></div>
+  <div class="container collection-banner__inner reveal">
+    <span class="collection-banner__eyebrow">Reserve Collection</span>
+    <h2 class="collection-banner__title">Limited Edition Reserve Collection</h2>
+    <p class="collection-banner__subtitle">Rare spirits crafted for collectors and connoisseurs.</p>
+    <a href="#bestsellers" class="btn btn--primary">Explore Reserve</a>
+  </div>
+</section>
+
+<!-- ============================== 7. CUSTOMER REVIEWS ============================== -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">Testimonials</span>
+      <h2 class="section-head__title">Customer Reviews</h2>
+    </div>
+
+    <div class="reviews__grid">
+      <blockquote class="review-card reveal reveal-delay-1">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__quote">"Absolutely premium taste and packaging."</p>
+        <cite class="review-card__author">— Verified Buyer</cite>
+      </blockquote>
+
+      <blockquote class="review-card reveal reveal-delay-2">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__quote">"My favorite destination for premium spirits."</p>
+        <cite class="review-card__author">— Verified Buyer</cite>
+      </blockquote>
+
+      <blockquote class="review-card reveal reveal-delay-3">
+        <div class="review-card__stars">★★★★★</div>
+        <p class="review-card__quote">"Exceptional quality and fast delivery."</p>
+        <cite class="review-card__author">— Verified Buyer</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== 8. NEWSLETTER ============================== -->
+<section class="newsletter" id="newsletter">
+  <div class="container newsletter__inner reveal">
+    <h2 class="newsletter__title">Join the Velvet Circle</h2>
+    <p class="newsletter__subtitle">Get exclusive offers, limited editions and premium launches.</p>
+
+    <form class="newsletter__form" id="newsletterForm" novalidate>
+      <input type="email" class="newsletter__input" id="newsletterEmail" placeholder="Enter your email" required aria-label="Email address" />
+      <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+    </form>
+    <p class="newsletter__message" id="newsletterMessage" role="status"></p>
+  </div>
+</section>
+
+<!-- ============================== 9. FOOTER ============================== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <span class="footer__logo">VELVET BARREL</span>
+        <p class="footer__tagline">"Crafted for Every Celebration." Handcrafted spirits for life's finest moments.</p>
+        <div class="footer__social">
+          <a href="#" class="footer__social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer__social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-link" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="footer__social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Explore</h4>
+        <div class="footer__links">
+          <a href="#story" class="footer__link">About</a>
+          <a href="#bestsellers" class="footer__link">Products</a>
+          <a href="#categories" class="footer__link">Collections</a>
+          <a href="#footer" class="footer__link">Contact</a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Support</h4>
+        <div class="footer__links">
+          <a href="#" class="footer__link">FAQs</a>
+          <a href="#" class="footer__link">Privacy Policy</a>
+          <a href="#" class="footer__link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year"></span> Velvet Barrel. All rights reserved.</span>
+      <span>Please drink responsibly. 21+</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ============================== FLOATING CTA ============================== -->
+<a href="#bestsellers" class="btn btn--primary btn--sm floating-cta" id="floatingCta">
+  <i class="fa-solid fa-bag-shopping"></i> Shop Now
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
